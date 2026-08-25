@@ -8,7 +8,7 @@
 
 ---
 
-**Team:** [Namen eintragen] · **Präsentationsdauer:** 20–25 Min. · **Datum:** [Datum eintragen]
+**Team:** [TEAM STACK] · **Präsentationsdauer:** 20–25 Min. · 27.08.2026
 
 </div>
 
